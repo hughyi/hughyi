@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" role="img" aria-labelledby="t">
 <title id="t">안녕하세요, Hi, 你好, Hola. Welcome to my GitHub! Thanks for stopping by, and make yourself at home. Oh, and don't forget to take your shoes off!</title>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; text-anchor: middle; }
-.h { font-size: 60px; font-weight: 700; letter-spacing: -0.9px; fill: #1d1d1f; }
+.h { font-size: 46px; font-weight: 700; letter-spacing: -0.6px; fill: #1d1d1f; }
 .ko { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; }
 .zh { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
 .dot { fill: #c7c7cc; font-weight: 400; }
-.s { font-size: 30px; font-weight: 600; letter-spacing: -0.3px; fill: #1d1d1f; }
+.s { font-size: 28px; font-weight: 600; letter-spacing: -0.3px; fill: #1d1d1f; }
 .b { font-size: 22px; font-weight: 400; fill: #6e6e73; }
 </style>
-<text class="h" x="480" y="92"><tspan class="ko" xml:lang="ko">안녕하세요</tspan><tspan class="dot"> · </tspan>Hi<tspan class="dot"> · </tspan><tspan class="zh" xml:lang="zh-Hans">你好</tspan><tspan class="dot"> · </tspan>Hola</text>
-<text class="s" x="480" y="162">Welcome to my GitHub!</text>
-<text class="b" x="480" y="224">Thanks for stopping by, and make yourself at home.</text>
-<text class="b" x="480" y="259">Oh, and don’t forget to take your shoes off!</text>
+<text class="h" x="480" y="80"><tspan class="ko" xml:lang="ko">안녕하세요</tspan><tspan class="dot"> · </tspan>Hi<tspan class="dot"> · </tspan><tspan class="zh" xml:lang="zh-Hans">你好</tspan><tspan class="dot"> · </tspan>Hola</text>
+<text class="s" x="480" y="140">Welcome to my GitHub!</text>
+<text class="b" x="480" y="200">Thanks for stopping by, and make yourself at home.</text>
+<text class="b" x="480" y="235">Oh, and don’t forget to take your shoes off!</text>
 </svg>
